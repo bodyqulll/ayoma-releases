@@ -1,8 +1,8 @@
 {
-  "version": "1.2.7",
-  "tag": "v1.2.7",
-  "zip_url": "https://github.com/bodyqulll/ayoma-releases/releases/download/v1.2.7/ayoma-1.2.7.zip",
-  "zip_sha256": "5b3a66e77ae8f36e17998539cb2867a7b68d9423a326f2e59c0e4476b02923c5",
-  "launcher_url": "https://github.com/bodyqulll/ayoma-releases/releases/download/v1.2.7/ayoma-launcher.exe",
-  "launcher_sha256": "58c5e1e70f98ea6cc932aab3f50e5a7f526b23b5a3cb323fa5e9ef17b1652de8"
+  "version": "1.2.8",
+  "tag": "v1.2.8",
+  "zip_url": "https://github.com/bodyqulll/ayoma-releases/releases/download/v1.2.8/ayoma-1.2.8.zip",
+  "zip_sha256": "cf17e88152093c14a3f29e84c83f3071389e9f17cebefbfb33be53917d13aa06",
+  "launcher_url": "https://github.com/bodyqulll/ayoma-releases/releases/download/v1.2.8/ayoma-launcher.exe",
+  "launcher_sha256": "51a64d1680a60387cf572e3bbcfe5a4e54f4cd0643be63821d51d062e44a9199"
 }
