@@ -1,8 +1,9 @@
 {
-    "version":  "1.4.3",
-    "tag":  "v1.4.3",
-    "zip_url":  "https://github.com/bodyqulll/ayoma-releases/releases/download/v1.4.3/ayoma-1.4.3.zip",
-    "zip_sha256":  "8bfa1294ef7732983c1c487ccf8ebd8994f0161809d9643e4ea364c2ceaac7df",
-    "launcher_url":  "https://github.com/bodyqulll/ayoma-releases/releases/download/v1.4.3/ayoma-launcher.exe",
-    "launcher_sha256":  "72d93b673169b927f63ae9e046fff9425d9a3bfb3c77422aefd6f0f078cc2219"
+    "version":  "1.4.4",
+    "tag":  "v1.4.4",
+    "zip_url":  "https://github.com/bodyqulll/ayoma-releases/releases/download/v1.4.4/ayoma-1.4.4.zip",
+    "zip_sha256":  "380512209fefd01eef658684da7f914361b67339907d4d5b44c3c14f68c7713b",
+    "launcher_url":  "https://github.com/bodyqulll/ayoma-releases/releases/download/v1.4.4/ayoma-launcher.exe",
+    "launcher_sha256":  "718f42ba8f4f9dec6e9338a5fa3f4a41312c878ead8282763587c74185597f9a",
+    "sig":  "Bpxxiky8qT81306m0C9dXJITT/pSyyifY3R7Un31CNXOii7QUVRP01lQuAYYEO7QJlADJYJfpcRFwRBmuatLVh062YeUOSQ4fIaWRww2FMKhI9y5vP+i3q1jzcAvGHc6DSrPXOu1k6ZxVYB0e/FaiFHePg0FqrkDPPregQC4rnWvq+xVWqM+A7oUcwDrxFx9C396gMhfAO/H4Rxg1yky9XC5qgLMrFuKUiALdF3kvM6HYmJChYdd/STdjaSx758GHlfX0Gs9hFFfrf0WDtEX6jLKOsI59Ih/YsJpZRPzfWVLIYxQAKmuLBshUZczQwOQ1D/2ypj26O887dQ8Kfq6GgnytHXiStWCxwZMP/OvsZIYBr1m6MKIDt9dGww/DogSHXy5lYZcJB4t/XAWH65UIHmjY5nQosxFKPbCs/fJ+CrHgPW7Omwi5uXiDPblDC+xaUGPj/kC94yTzC3sodZP3LdmmGAFYi4JeIDiU4yb7Kq9jcdaMtI7MCDCokfT8lkd"
 }
