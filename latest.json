@@ -1,9 +1,9 @@
 {
-    "version":  "1.9.0",
-    "tag":  "v1.9.0",
-    "zip_url":  "https://github.com/bodyqulll/ayoma-releases/releases/download/v1.9.0/ayoma-1.9.0.zip",
-    "zip_sha256":  "a1c4fbc974a7e2ed7ef61940e5a806227498eb4d84ce146df622421bf8deea68",
-    "launcher_url":  "https://github.com/bodyqulll/ayoma-releases/releases/download/v1.9.0/ayoma-launcher.exe",
+    "version":  "1.9.1",
+    "tag":  "v1.9.1",
+    "zip_url":  "https://github.com/bodyqulll/ayoma-releases/releases/download/v1.9.1/ayoma-1.9.1.zip",
+    "zip_sha256":  "6a9469b9af8ab91fc490b655f68ca298635c8aaaf6985a823bca3c6522797dfa",
+    "launcher_url":  "https://github.com/bodyqulll/ayoma-releases/releases/download/v1.9.1/ayoma-launcher.exe",
     "launcher_sha256":  "884963869bc1a491319d3c7d54a05bc037890cc4c1e58637cd664c16d3c58c69",
-    "sig":  "IQu25lV1sdp4J5HKBZxDA+kYMIEycguh+6OrHf7BPFWzU6FzBiNwgAFgAD3fRc/GZNwmSgYaFQ1nY9xQqEJpXv16nctCYXUfZe62tBhS71TQP4I1nAhaaboD3z/VaKjj+aJ5sCYWUrEy+wID8ji3vX4fgqs6Qcshenzv16kRhnWVW9u0dJcXGg9GaFiaYm+20w9gn8yPkOlI+kd3q/hc/wr8Dt484R4/irtIQQqh6RYak6E9enO0pK6tamZepIHAf659wF8qBeipYuTCfQn49El5XQoGTq9Kn45RLoPWDuixlfErjpO9guih4670AsSUc3fvXqKP51J0JG4v2BIjic+t16Vxsapa7ZT0R7I5p2W1jBOFkWHT0W3D4fSoh9SCI66zcAJFD99lgVlzYA/UdUdugwvkEqeI9vn9opQsyQOs59VBmaYLL26E/H0hc7qA95FZIoKFMpyPyB9eDViURuBlZwt61MLsDNAL/u1XuHIErset1tw75KD+q8gJ5K52"
+    "sig":  "vVz1HeDdTFz8rIYcRRJCBvQespz8Z72HsdYm1tt0qUcJCn1NXpr1GLNYg9UBWoxjescUPM6NqHu1hTC52AVY5gvUzvvRr9eOQ7yGGTldAUuswlBciWbDJ8DOHpv3QBZBvtFpa+uw2MkChZsxtS+BTM0rd46csxOurAEH7f5WbYm0g3wXdx63MmqnuYCVYEbymawxAEhlbfM7FqjXqQgTVY1KyrAVBM/DpjNEvI5djbbrm1OmzZH1zamLP20Y8rBIUBxrSjarya+gp7PSMfMcIgnr6tygmm5UHLwctqWgoVeivzJuQsuaSZJKwKfgON1UKq9uEHCZrF2gdqCMVjqfIfZIQwK2B2ToCam/lyvF1FPZfmxKzL7LOR6T0AYawkn8+PBT6HRm7k1Vg6uqG9K9T9+zeg4KPj6jCal5s5eh8Z+E6XSmZZtPCGi8m9lMeId2zF5oEI2ToLbfvXicLPA8QScx6a+ubG2+NHmvR4STROheDVCVpO04PNNX46YUJknP"
 }
